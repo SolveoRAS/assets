@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logos/solveo/icon-color.png" alt="Solveo" width="48"/>
+  <img src="logos/solveo-ras/icon-color.png" alt="Solveo x RAS" width="48"/>
 </p>
 
 <h1 align="center">assets</h1>
@@ -29,11 +29,11 @@
 Reference any asset directly via its raw GitHub URL:
 
 ```markdown
-![Solveo](https://raw.githubusercontent.com/SolveoRAS/assets/main/logos/solveo/icon-color.png)
+![Solveo x RAS](https://raw.githubusercontent.com/SolveoRAS/assets/main/logos/solveo-ras/icon-color.png)
 ```
 
 ```html
-<img src="https://raw.githubusercontent.com/SolveoRAS/assets/main/logos/solveo/icon-color.png" width="48" />
+<img src="https://raw.githubusercontent.com/SolveoRAS/assets/main/logos/solveo-ras/icon-color.png" width="48" />
 ```
 
 ## Conventions
