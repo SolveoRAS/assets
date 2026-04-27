@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.swp
+
+# Editable masters stay out of the public repo
+*.ai
+*.eps
+*.pdf
+*.psd
+*.sketch
+*.fig
+*.zip
