@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logos/solveo-ras/icon-color.png" alt="Solveo x RAS" width="48"/>
+  <img src="logos/solveo-ras/icon-color.png" alt="Solveo x RAS" width="80"/>
 </p>
 
 <h1 align="center">assets</h1>
